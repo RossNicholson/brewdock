@@ -131,7 +131,7 @@ enum DiscoverCatalog {
         // MARK: Featured: our own apps, always listed first
         .init("mopup", "Mop Up", "Free Mac cleaner and app uninstaller", .utilities, .cask, tap: "rossnicholson/tap", bundledIcon: "MopUpIcon"),
         .init("clawdbar", "ClawdBar", "Your Claude Code usage limits in the menu bar", .utilities, .cask, tap: "rossnicholson/tap", bundledIcon: "ClawdBarIcon"),
-        .init("keybar", "KeyBar", "API keys for Claude Code, kept in your Keychain", .utilities, .cask, tap: "rossnicholson/tap", bundledIcon: "KeyBarIcon"),
+        .init("keybar", "KeyBar", "API keys and passwords for Claude Code, kept in your Keychain", .utilities, .cask, tap: "rossnicholson/tap", bundledIcon: "KeyBarIcon"),
         .init("reporadar", "Repo Radar", "Your repos with work you haven't committed or pushed", .utilities, .cask, tap: "rossnicholson/tap", bundledIcon: "RepoRadarIcon"),
         .init("macping", "MacPing", "Ping lots of hosts at once, with port checks and traceroute", .utilities, .cask, tap: "rossnicholson/tap", bundledIcon: "MacPingIcon"),
 
