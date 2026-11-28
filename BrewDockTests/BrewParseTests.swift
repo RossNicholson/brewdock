@@ -201,6 +201,9 @@ final class BrewParseTests: XCTestCase {
         let macping = DiscoverCatalog.all.first { $0.id == "macping" }!
         XCTAssertEqual(macping.installToken, "rossnicholson/tap/macping")
         XCTAssertNotNil(macping.bundledIcon)
+        let taurine = DiscoverCatalog.all.first { $0.id == "taurine" }!
+        XCTAssertEqual(taurine.installToken, "rossnicholson/tap/taurine")
+        XCTAssertNotNil(taurine.bundledIcon)
         let utmMCP = DiscoverCatalog.all.first { $0.id == "utm-mcp" }!
         XCTAssertEqual(utmMCP.installToken, "rossnicholson/tap/utm-mcp")
         XCTAssertEqual(utmMCP.category, .ai)
