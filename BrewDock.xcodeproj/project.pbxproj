@@ -1341,7 +1341,7 @@
 			repositoryURL = "https://github.com/RossNicholson/mac-house-style";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.4.0;
+				minimumVersion = 1.4.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
