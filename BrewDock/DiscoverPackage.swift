@@ -135,6 +135,7 @@ enum DiscoverCatalog {
         .init("reporadar", "Repo Radar", "Your repos with work you haven't committed or pushed", .utilities, .cask, tap: "rossnicholson/tap", bundledIcon: "RepoRadarIcon"),
         .init("macping", "MacPing", "Ping lots of hosts at once, with port checks and traceroute", .utilities, .cask, tap: "rossnicholson/tap", bundledIcon: "MacPingIcon"),
         .init("taurine", "Taurine", "Keeps your Mac awake: timers, triggers and closed-lid mode", .utilities, .cask, tap: "rossnicholson/tap", bundledIcon: "TaurineIcon"),
+        .init("drmac", "Dr. Mac", "Checks your Mac for viruses with ClamAV: scans, quarantine, folder watching", .security, .cask, tap: "rossnicholson/tap", bundledIcon: "DrMacIcon"),
         .init("utm-mcp", "utm-mcp", "Lets Claude and other AI apps run and control UTM virtual machines", .ai, .formula, tap: "rossnicholson/tap", bundledIcon: "UTMMCPIcon"),
 
         // MARK: Browsers
