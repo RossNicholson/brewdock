@@ -139,7 +139,6 @@ enum DiscoverCatalog {
         // MARK: Browsers
         .init("google-chrome",  "Google Chrome",   "Fast, secure web browser by Google",              .browsers, .cask, icon("https://www.gstatic.com/images/branding/product/2x/chrome_96dp.png")),
         .init("firefox",        "Firefox",         "Free and open-source web browser",                .browsers, .cask, icon("firefox.com")),
-        .init("arc",            "Arc",             "Browser that puts you in control",                .browsers, .cask, icon("arc.net")),
         .init("brave-browser",  "Brave",           "Privacy-focused browser with ad blocking",        .browsers, .cask, icon("brave.com")),
         .init("opera",          "Opera",           "Feature-rich browser with built-in VPN",          .browsers, .cask, icon("opera.com")),
         .init("vivaldi",        "Vivaldi",         "Highly customisable Chromium-based browser",      .browsers, .cask, icon("vivaldi.com")),
