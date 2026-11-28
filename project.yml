@@ -30,8 +30,8 @@ targets:
       path: BrewDock/Info.plist
       properties:
         CFBundleDisplayName: BrewDock
-        CFBundleShortVersionString: "1.7.8"
-        CFBundleVersion: "36"
+        CFBundleShortVersionString: "1.7.9"
+        CFBundleVersion: "37"
         LSUIElement: true
         NSHighResolutionCapable: true
         LSMinimumSystemVersion: "13.0"
