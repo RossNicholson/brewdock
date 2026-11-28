@@ -207,6 +207,7 @@ final class BrewParseTests: XCTestCase {
         let utmMCP = DiscoverCatalog.all.first { $0.id == "utm-mcp" }!
         XCTAssertEqual(utmMCP.installToken, "rossnicholson/tap/utm-mcp")
         XCTAssertEqual(utmMCP.category, .ai)
+        XCTAssertEqual(utmMCP.type, .formula)  // a command-line tool, so Tools and a "tool" pill
         XCTAssertNotNil(utmMCP.bundledIcon)
         XCTAssertEqual(DiscoverCatalog.all.first { $0.id == "git" }?.installToken, "git")
     }
